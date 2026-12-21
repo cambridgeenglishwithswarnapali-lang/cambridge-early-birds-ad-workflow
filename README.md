@@ -1,3 +1,15 @@
+# Cambridge early birds ad workflow
+
+This fork adapts Christmas Mini Dramas for a 16:9 landscape advertisement for a new online Cambridge early birds class. Start with [SYSTEM_PROMPT.md](SYSTEM_PROMPT.md).
+
+Copy the prompt below its divider into a browser-capable assistant. Provide the class facts and any approved assets, then review the script and storyboard. The assistant can use VideoExpress to create scenes, select Landscape 16:9, assemble, preview and export.
+
+The upstream playbook and other documents are retained as technical references and still describe Christmas and 9:16. The adapted system prompt overrides those defaults. This repository is a workflow, not a finished video.
+
+---
+
+## Upstream README (historical reference)
+
 # Christmas Mini Dramas: VideoExpress Workflow v2.1.0
 
 **Upload one photo of yourself, name a story, and get back a Christmas 3D cartoon mini drama starring you. Want another look? Ask for Realistic, Anime, Comic book, Watercolor, 2D cartoon or any style you can describe.**
